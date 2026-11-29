@@ -6,7 +6,7 @@
       "score": 0.546,
       "metrics": {
         "ownership": 0.42857142857142855,
-        "weirdness": 0.47090558768818236,
+        "weirdness": 0.4707360941872796,
         "firstMoverRate": 0.8064516129032258,
         "commits": 57
       }
@@ -14,10 +14,10 @@
     {
       "login": "yasen-posthog",
       "avatarUrl": "https://avatars.githubusercontent.com/u/213223200?v=4",
-      "score": 0.452,
+      "score": 0.451,
       "metrics": {
         "ownership": 0.5555555555555556,
-        "weirdness": 0.4066654147062959,
+        "weirdness": 0.4065190432326147,
         "firstMoverRate": 0.4074074074074074,
         "commits": 118
       }
@@ -28,7 +28,7 @@
       "score": 0.444,
       "metrics": {
         "ownership": 0.7,
-        "weirdness": 0.34439381215208126,
+        "weirdness": 0.34426985415617495,
         "firstMoverRate": 0.36363636363636365,
         "commits": 21
       }
@@ -36,12 +36,12 @@
     {
       "login": "posthog[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/1203049?v=4",
-      "score": 0.433,
+      "score": 0.432,
       "metrics": {
-        "ownership": 0.612565445026178,
-        "weirdness": 0.5031010174812518,
-        "firstMoverRate": 0.2639593908629442,
-        "commits": 2249
+        "ownership": 0.6095652173913043,
+        "weirdness": 0.5035065237874593,
+        "firstMoverRate": 0.26262626262626265,
+        "commits": 2252
       }
     },
     {
@@ -50,7 +50,7 @@
       "score": 0.432,
       "metrics": {
         "ownership": 0.7142857142857143,
-        "weirdness": 0.3375639589305287,
+        "weirdness": 0.33744245921025867,
         "firstMoverRate": 0.3333333333333333,
         "commits": 47
       }
@@ -63,7 +63,7 @@
       "score": 0.546,
       "metrics": {
         "ownership": 0.42857142857142855,
-        "weirdness": 0.47090558768818236,
+        "weirdness": 0.4707360941872796,
         "firstMoverRate": 0.8064516129032258,
         "commits": 57
       }
@@ -71,10 +71,10 @@
     {
       "login": "yasen-posthog",
       "avatarUrl": "https://avatars.githubusercontent.com/u/213223200?v=4",
-      "score": 0.452,
+      "score": 0.451,
       "metrics": {
         "ownership": 0.5555555555555556,
-        "weirdness": 0.4066654147062959,
+        "weirdness": 0.4065190432326147,
         "firstMoverRate": 0.4074074074074074,
         "commits": 118
       }
@@ -85,7 +85,7 @@
       "score": 0.444,
       "metrics": {
         "ownership": 0.7,
-        "weirdness": 0.34439381215208126,
+        "weirdness": 0.34426985415617495,
         "firstMoverRate": 0.36363636363636365,
         "commits": 21
       }
@@ -93,12 +93,12 @@
     {
       "login": "posthog[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/1203049?v=4",
-      "score": 0.433,
+      "score": 0.432,
       "metrics": {
-        "ownership": 0.612565445026178,
-        "weirdness": 0.5031010174812518,
-        "firstMoverRate": 0.2639593908629442,
-        "commits": 2249
+        "ownership": 0.6095652173913043,
+        "weirdness": 0.5035065237874593,
+        "firstMoverRate": 0.26262626262626265,
+        "commits": 2252
       }
     },
     {
@@ -107,7 +107,7 @@
       "score": 0.432,
       "metrics": {
         "ownership": 0.7142857142857143,
-        "weirdness": 0.3375639589305287,
+        "weirdness": 0.33744245921025867,
         "firstMoverRate": 0.3333333333333333,
         "commits": 47
       }
@@ -118,7 +118,7 @@
       "score": 0.425,
       "metrics": {
         "ownership": 0.47058823529411764,
-        "weirdness": 0.39502924848540366,
+        "weirdness": 0.39488706522821726,
         "firstMoverRate": 0.4117647058823529,
         "commits": 57
       }
@@ -129,7 +129,7 @@
       "score": 0.418,
       "metrics": {
         "ownership": 0.4645669291338583,
-        "weirdness": 0.5350674716693883,
+        "weirdness": 0.5348748843198993,
         "firstMoverRate": 0.29347826086956524,
         "commits": 463
       }
@@ -140,7 +140,7 @@
       "score": 0.412,
       "metrics": {
         "ownership": 0.5769230769230769,
-        "weirdness": 0.30359733498322433,
+        "weirdness": 0.30348806090256697,
         "firstMoverRate": 0.4,
         "commits": 96
       }
@@ -151,9 +151,20 @@
       "score": 0.41,
       "metrics": {
         "ownership": 0.7721518987341772,
-        "weirdness": 0.4682120584255629,
+        "weirdness": 0.4680435344092372,
         "firstMoverRate": 0.19047619047619047,
         "commits": 268
+      }
+    },
+    {
+      "login": "andrewm4894",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2178292?v=4",
+      "score": 0.409,
+      "metrics": {
+        "ownership": 0.9090909090909091,
+        "weirdness": 0.25551347186268697,
+        "firstMoverRate": 0.29411764705882354,
+        "commits": 107
       }
     },
     {
@@ -162,9 +173,9 @@
       "score": 0.408,
       "metrics": {
         "ownership": 0.6587677725118484,
-        "weirdness": 0.59013338579737,
+        "weirdness": 0.5899209785204688,
         "firstMoverRate": 0.17475728155339806,
-        "commits": 689
+        "commits": 690
       }
     },
     {
@@ -173,7 +184,7 @@
       "score": 0.407,
       "metrics": {
         "ownership": null,
-        "weirdness": 0.16356685578221866,
+        "weirdness": 0.16350798300656466,
         "firstMoverRate": 0.6666666666666666,
         "commits": 5
       }
@@ -184,20 +195,9 @@
       "score": 0.406,
       "metrics": {
         "ownership": 0.45454545454545453,
-        "weirdness": 0.23534510622438395,
+        "weirdness": 0.23526039823404107,
         "firstMoverRate": 0.625,
         "commits": 94
-      }
-    },
-    {
-      "login": "k11kirky",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4571455?v=4",
-      "score": 0.389,
-      "metrics": {
-        "ownership": 0.7272727272727273,
-        "weirdness": 0.3232140965950055,
-        "firstMoverRate": 0.25,
-        "commits": 70
       }
     },
     {
@@ -206,9 +206,9 @@
       "score": 0.385,
       "metrics": {
         "ownership": 0.1346749226006192,
-        "weirdness": 0.45956884795567393,
+        "weirdness": 0.45711233370002236,
         "firstMoverRate": 0.9243119266055045,
-        "commits": 3335
+        "commits": 3356
       }
     },
     {
@@ -217,7 +217,7 @@
       "score": 0.384,
       "metrics": {
         "ownership": 0.7169811320754716,
-        "weirdness": 0.34175359075095646,
+        "weirdness": 0.34163058305247734,
         "firstMoverRate": 0.23076923076923078,
         "commits": 80
       }
@@ -228,20 +228,9 @@
       "score": 0.382,
       "metrics": {
         "ownership": 0.8125,
-        "weirdness": 0.27494556851323415,
+        "weirdness": 0.27484660709042796,
         "firstMoverRate": 0.25,
         "commits": 43
-      }
-    },
-    {
-      "login": "andrewm4894",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2178292?v=4",
-      "score": 0.38,
-      "metrics": {
-        "ownership": 0.9090909090909091,
-        "weirdness": 0.25560547218602864,
-        "firstMoverRate": 0.23529411764705882,
-        "commits": 107
       }
     },
     {
@@ -250,7 +239,7 @@
       "score": 0.379,
       "metrics": {
         "ownership": 0.25,
-        "weirdness": 0.27964824791385223,
+        "weirdness": 0.27954759385112826,
         "firstMoverRate": 0.7777777777777778,
         "commits": 75
       }
@@ -261,7 +250,7 @@
       "score": 0.378,
       "metrics": {
         "ownership": 0.7575757575757576,
-        "weirdness": 0.19075634196857202,
+        "weirdness": 0.19068768285501514,
         "firstMoverRate": 0.375,
         "commits": 63
       }
@@ -272,7 +261,7 @@
       "score": 0.377,
       "metrics": {
         "ownership": 0.7105263157894737,
-        "weirdness": 0.4074672375242078,
+        "weirdness": 0.40732057744966893,
         "firstMoverRate": 0.18518518518518517,
         "commits": 98
       }
@@ -283,9 +272,20 @@
       "score": 0.375,
       "metrics": {
         "ownership": 0.5333333333333333,
-        "weirdness": 0.2971943965100934,
+        "weirdness": 0.2970874270452364,
         "firstMoverRate": 0.3333333333333333,
         "commits": 56
+      }
+    },
+    {
+      "login": "adamleithp",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/814190?v=4",
+      "score": 0.37,
+      "metrics": {
+        "ownership": 0.74,
+        "weirdness": 0.32880217381374394,
+        "firstMoverRate": 0.20833333333333334,
+        "commits": 152
       }
     },
     {
@@ -294,7 +294,7 @@
       "score": 0.367,
       "metrics": {
         "ownership": 0.6,
-        "weirdness": 0.2063983920222667,
+        "weirdness": 0.2063241028505958,
         "firstMoverRate": 0.4,
         "commits": 27
       }
@@ -305,7 +305,7 @@
       "score": 0.366,
       "metrics": {
         "ownership": 0.8666666666666667,
-        "weirdness": 0.36867203294148976,
+        "weirdness": 0.3685393364622338,
         "firstMoverRate": 0.15384615384615385,
         "commits": 18
       }
@@ -316,9 +316,20 @@
       "score": 0.357,
       "metrics": {
         "ownership": 0.55,
-        "weirdness": 0.20634768347979138,
+        "weirdness": 0.20627341255969492,
         "firstMoverRate": 0.4,
         "commits": 89
+      }
+    },
+    {
+      "login": "k11kirky",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4571455?v=4",
+      "score": 0.352,
+      "metrics": {
+        "ownership": 0.7272727272727273,
+        "weirdness": 0.31942156903804003,
+        "firstMoverRate": 0.1875,
+        "commits": 69
       }
     },
     {
@@ -327,7 +338,7 @@
       "score": 0.351,
       "metrics": {
         "ownership": 0.5,
-        "weirdness": 0.327530565557109,
+        "weirdness": 0.3274126771657619,
         "firstMoverRate": 0.2631578947368421,
         "commits": 267
       }
@@ -338,20 +349,9 @@
       "score": 0.347,
       "metrics": {
         "ownership": 0.46153846153846156,
-        "weirdness": 0.21182591174568274,
+        "weirdness": 0.21174966904161982,
         "firstMoverRate": 0.42857142857142855,
         "commits": 65
-      }
-    },
-    {
-      "login": "adamleithp",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/814190?v=4",
-      "score": 0.347,
-      "metrics": {
-        "ownership": 0.74,
-        "weirdness": 0.32481807524447304,
-        "firstMoverRate": 0.17391304347826086,
-        "commits": 151
       }
     },
     {
@@ -360,7 +360,7 @@
       "score": 0.347,
       "metrics": {
         "ownership": 0.3305785123966942,
-        "weirdness": 0.31606663315756867,
+        "weirdness": 0.31595287099043146,
         "firstMoverRate": 0.4,
         "commits": 231
       }
@@ -371,7 +371,7 @@
       "score": 0.346,
       "metrics": {
         "ownership": 0.7333333333333333,
-        "weirdness": 0.3572060883095863,
+        "weirdness": 0.35707751877880495,
         "firstMoverRate": 0.15789473684210525,
         "commits": 79
       }
@@ -381,10 +381,10 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/16750763?v=4",
       "score": 0.335,
       "metrics": {
-        "ownership": 0.33663366336633666,
-        "weirdness": 0.3351027380934892,
+        "ownership": 0.33962264150943394,
+        "weirdness": 0.33238555371338346,
         "firstMoverRate": 0.3333333333333333,
-        "commits": 274
+        "commits": 280
       }
     },
     {
@@ -393,20 +393,31 @@
       "score": 0.334,
       "metrics": {
         "ownership": 0.7454545454545455,
-        "weirdness": 0.4011431615597861,
+        "weirdness": 0.40099877771598896,
         "firstMoverRate": 0.125,
         "commits": 94
       }
     },
     {
-      "login": "JakeRuth",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7349551?v=4",
-      "score": 0.328,
+      "login": "puemos",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13174025?v=4",
+      "score": 0.333,
       "metrics": {
-        "ownership": 0.7333333333333333,
-        "weirdness": 0.21697113502978238,
-        "firstMoverRate": 0.2222222222222222,
-        "commits": 62
+        "ownership": 0.398876404494382,
+        "weirdness": 0.333388646574472,
+        "firstMoverRate": 0.2777777777777778,
+        "commits": 483
+      }
+    },
+    {
+      "login": "tatoalo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2117114?v=4",
+      "score": 0.324,
+      "metrics": {
+        "ownership": 0.6,
+        "weirdness": 0.1888530367417817,
+        "firstMoverRate": 0.3,
+        "commits": 294
       }
     },
     {
@@ -415,7 +426,7 @@
       "score": 0.322,
       "metrics": {
         "ownership": 0.7777777777777778,
-        "weirdness": 0.21544944719394726,
+        "weirdness": 0.21537190026728678,
         "firstMoverRate": 0.2,
         "commits": 32
       }
@@ -426,20 +437,9 @@
       "score": 0.322,
       "metrics": {
         "ownership": 0.5604395604395604,
-        "weirdness": 0.2837249479628856,
+        "weirdness": 0.28362282656959364,
         "firstMoverRate": 0.21052631578947367,
         "commits": 164
-      }
-    },
-    {
-      "login": "puemos",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13174025?v=4",
-      "score": 0.322,
-      "metrics": {
-        "ownership": 0.398876404494382,
-        "weirdness": 0.33350868667670097,
-        "firstMoverRate": 0.25,
-        "commits": 483
       }
     },
     {
@@ -448,7 +448,7 @@
       "score": 0.321,
       "metrics": {
         "ownership": 0.7894736842105263,
-        "weirdness": 0.3569450501478646,
+        "weirdness": 0.3568165745727998,
         "firstMoverRate": 0.11764705882352941,
         "commits": 65
       }
@@ -459,7 +459,7 @@
       "score": 0.32,
       "metrics": {
         "ownership": 0.5769230769230769,
-        "weirdness": 0.37745612123943884,
+        "weirdness": 0.3773202630948368,
         "firstMoverRate": 0.15,
         "commits": 55
       }
@@ -470,7 +470,7 @@
       "score": 0.319,
       "metrics": {
         "ownership": 0.5138888888888888,
-        "weirdness": 0.3161370261114148,
+        "weirdness": 0.31602323860767406,
         "firstMoverRate": 0.2,
         "commits": 216
       }
@@ -481,7 +481,7 @@
       "score": 0.318,
       "metrics": {
         "ownership": 0.64,
-        "weirdness": 0.15125402957547002,
+        "weirdness": 0.1511995885671901,
         "firstMoverRate": 0.3333333333333333,
         "commits": 53
       }
@@ -492,7 +492,7 @@
       "score": 0.317,
       "metrics": {
         "ownership": null,
-        "weirdness": 0.2063983920222667,
+        "weirdness": 0.2063241028505958,
         "firstMoverRate": 0.25,
         "commits": 4
       }
@@ -503,7 +503,7 @@
       "score": 0.317,
       "metrics": {
         "ownership": null,
-        "weirdness": 0.10319919601113335,
+        "weirdness": 0.1031620514252979,
         "firstMoverRate": 0.5,
         "commits": 4
       }
@@ -514,7 +514,7 @@
       "score": 0.317,
       "metrics": {
         "ownership": null,
-        "weirdness": 0.15479879401670002,
+        "weirdness": 0.15474307713794686,
         "firstMoverRate": 0.3333333333333333,
         "commits": 4
       }
@@ -525,7 +525,7 @@
       "score": 0.317,
       "metrics": {
         "ownership": null,
-        "weirdness": 0.10319919601113335,
+        "weirdness": 0.1031620514252979,
         "firstMoverRate": 0.5,
         "commits": 2
       }
@@ -536,7 +536,7 @@
       "score": 0.317,
       "metrics": {
         "ownership": 0.6052631578947368,
-        "weirdness": 0.1752150803503244,
+        "weirdness": 0.17515201501800307,
         "firstMoverRate": 0.3,
         "commits": 101
       }
@@ -547,7 +547,7 @@
       "score": 0.313,
       "metrics": {
         "ownership": 0.46153846153846156,
-        "weirdness": 0.35912150640163176,
+        "weirdness": 0.35899224745257513,
         "firstMoverRate": 0.18518518518518517,
         "commits": 161
       }
@@ -558,7 +558,7 @@
       "score": 0.313,
       "metrics": {
         "ownership": 0.8571428571428571,
-        "weirdness": 0.32218046939694506,
+        "weirdness": 0.3220645066708524,
         "firstMoverRate": 0.1111111111111111,
         "commits": 10
       }
@@ -569,7 +569,7 @@
       "score": 0.309,
       "metrics": {
         "ownership": 0.3431372549019608,
-        "weirdness": 0.3181486947927057,
+        "weirdness": 0.31803418322712246,
         "firstMoverRate": 0.2692307692307692,
         "commits": 375
       }
@@ -580,7 +580,7 @@
       "score": 0.309,
       "metrics": {
         "ownership": 0.9166666666666666,
-        "weirdness": 0.3206286115613503,
+        "weirdness": 0.3205132073969404,
         "firstMoverRate": 0.1,
         "commits": 21
       }
@@ -591,7 +591,7 @@
       "score": 0.306,
       "metrics": {
         "ownership": 0.48863636363636365,
-        "weirdness": 0.16111544029582237,
+        "weirdness": 0.16105744986050116,
         "firstMoverRate": 0.36363636363636365,
         "commits": 181
       }
@@ -602,11 +602,11 @@
       "score": 0.305,
       "metrics": {
         "ownership": 0.572289156626506,
-        "weirdness": 0.28603237223811756,
+        "weirdness": 0.2859294203313879,
         "firstMoverRate": 0.17391304347826086,
         "commits": 284
       }
     }
   ],
-  "lastUpdated": "2026-11-28T05:43:41.353Z"
+  "lastUpdated": "2026-11-29T04:51:44.200Z"
 }
