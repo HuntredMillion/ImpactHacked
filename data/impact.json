@@ -14,12 +14,12 @@
     {
       "login": "posthog[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/1203049?v=4",
-      "score": 0.457,
+      "score": 0.46,
       "metrics": {
-        "ownership": 0.5963302752293578,
-        "weirdness": 0.47521641599752784,
-        "firstMoverRate": 0.33707865168539325,
-        "commits": 2036
+        "ownership": 0.5969387755102041,
+        "weirdness": 0.47586420454768835,
+        "firstMoverRate": 0.34269662921348315,
+        "commits": 2033
       }
     },
     {
@@ -36,12 +36,12 @@
     {
       "login": "pauldambra",
       "avatarUrl": "https://avatars.githubusercontent.com/u/984817?v=4",
-      "score": 0.434,
+      "score": 0.435,
       "metrics": {
-        "ownership": 0.6382978723404256,
-        "weirdness": 0.5736052984680214,
+        "ownership": 0.6417112299465241,
+        "weirdness": 0.5741990527579746,
         "firstMoverRate": 0.22340425531914893,
-        "commits": 619
+        "commits": 614
       }
     },
     {
@@ -71,12 +71,12 @@
     {
       "login": "posthog[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/1203049?v=4",
-      "score": 0.457,
+      "score": 0.46,
       "metrics": {
-        "ownership": 0.5963302752293578,
-        "weirdness": 0.47521641599752784,
-        "firstMoverRate": 0.33707865168539325,
-        "commits": 2036
+        "ownership": 0.5969387755102041,
+        "weirdness": 0.47586420454768835,
+        "firstMoverRate": 0.34269662921348315,
+        "commits": 2033
       }
     },
     {
@@ -93,12 +93,12 @@
     {
       "login": "pauldambra",
       "avatarUrl": "https://avatars.githubusercontent.com/u/984817?v=4",
-      "score": 0.434,
+      "score": 0.435,
       "metrics": {
-        "ownership": 0.6382978723404256,
-        "weirdness": 0.5736052984680214,
+        "ownership": 0.6417112299465241,
+        "weirdness": 0.5741990527579746,
         "firstMoverRate": 0.22340425531914893,
-        "commits": 619
+        "commits": 614
       }
     },
     {
@@ -110,6 +110,17 @@
         "weirdness": 0.3920833347146181,
         "firstMoverRate": 0.35714285714285715,
         "commits": 117
+      }
+    },
+    {
+      "login": "thmsobrmlr",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1851359?v=4",
+      "score": 0.401,
+      "metrics": {
+        "ownership": 0.7066666666666667,
+        "weirdness": 0.4552677773571919,
+        "firstMoverRate": 0.2,
+        "commits": 264
       }
     },
     {
@@ -154,17 +165,6 @@
         "weirdness": 0.1641448679285495,
         "firstMoverRate": 0.5,
         "commits": 49
-      }
-    },
-    {
-      "login": "thmsobrmlr",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1851359?v=4",
-      "score": 0.386,
-      "metrics": {
-        "ownership": 0.72,
-        "weirdness": 0.4552677773571919,
-        "firstMoverRate": 0.175,
-        "commits": 264
       }
     },
     {
@@ -278,17 +278,6 @@
       }
     },
     {
-      "login": "phillram",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/14913130?v=4",
-      "score": 0.368,
-      "metrics": {
-        "ownership": 0.8947368421052632,
-        "weirdness": 0.33480215125236873,
-        "firstMoverRate": 0.16666666666666666,
-        "commits": 20
-      }
-    },
-    {
       "login": "skoob13",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13541795?v=4",
       "score": 0.356,
@@ -324,12 +313,12 @@
     {
       "login": "Piccirello",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8296030?v=4",
-      "score": 0.345,
+      "score": 0.348,
       "metrics": {
-        "ownership": 0.5932203389830508,
-        "weirdness": 0.401285493270853,
+        "ownership": 0.603448275862069,
+        "weirdness": 0.404042239746416,
         "firstMoverRate": 0.1724137931034483,
-        "commits": 133
+        "commits": 132
       }
     },
     {
@@ -569,9 +558,20 @@
       "score": 0.302,
       "metrics": {
         "ownership": 0.3,
-        "weirdness": 0.36878006616694287,
+        "weirdness": 0.3688184725315114,
         "firstMoverRate": 0.25,
-        "commits": 699
+        "commits": 698
+      }
+    },
+    {
+      "login": "phillram",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14913130?v=4",
+      "score": 0.302,
+      "metrics": {
+        "ownership": 0.9444444444444444,
+        "weirdness": 0.3215187596633134,
+        "firstMoverRate": 0.09090909090909091,
+        "commits": 19
       }
     },
     {
@@ -608,5 +608,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T13:01:54.356Z"
+  "lastUpdated": "2026-12-12T13:08:59.281Z"
 }
